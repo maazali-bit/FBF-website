@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Face Behind Faces | The podcast about the people behind a professional title</title>
+  <meta name="description" content="Face Behind Faces is a student-led podcast about careers, business and the people behind a professional title. Watch the interviews, browse guest reels and read MJ's weekly letter.">
+  <meta name="theme-color" content="#101010">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Face Behind Faces">
+  <meta property="og:description" content="Honest conversations about work, business and how people find their way.">
+  <meta property="og:image" content="assets/img/fbf-logo.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+  <link rel="preload" href="assets/fonts/Sora-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero-poster.webp" as="image" type="image/webp">
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function (d) {
+      var c = d.classList;
+      c.replace('no-js', 'js');
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('motion-ok');
+      // If the main script never arrives, show everything rather than leave it hidden.
+      setTimeout(function () { if (!window.__fbfReady) c.remove('motion-ok'); }, 3000);
+    })(document.documentElement);
+  </script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <!-- Icon sprite -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.1 24.1 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.1 24.1 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8a4 4 0 0 1 3.4 3.4z"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-substack" viewBox="0 0 24 24"><path d="M4 4.5h16M4 8h16M4 11.5h16v9l-8-4.4-8 4.4z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.2v15.6a.6.6 0 0 0 .9.5l12.6-7.8a.6.6 0 0 0 0-1L7.9 3.7a.6.6 0 0 0-.9.5Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-out" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.4 10.9a1 1 0 0 0 0-1.8l-8.6-3.9a2 2 0 0 0-1.7 0L2.6 9.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.7 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.6a1 1 0 0 0-.2-.7l-3.5-4.3a1 1 0 0 0-.8-.4H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-calculator" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8M16 14v4M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-9 5.7a2 2 0 0 1-2 0L2 7"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Face Behind Faces, back to top">
+        <span class="badge brand__badge"><img src="assets/img/fbf-logo.webp" alt="" width="52" height="52"></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a class="roll" href="#episodes"><span class="roll__track"><span>Episodes</span><span aria-hidden="true">Episodes</span></span></a></li>
+          <li><a class="roll" href="#fields"><span class="roll__track"><span>Explore</span><span aria-hidden="true">Explore</span></span></a></li>
+          <li><a class="roll" href="#about"><span class="roll__track"><span>About</span><span aria-hidden="true">About</span></span></a></li>
+        </ul>
+      </nav>
+      <div class="site-header__end">
+        <a class="nav-cta" href="#contact">Contact us</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
+          <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+          <span class="visually-hidden menu-toggle__sr">Open menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu overlay -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden data-menu>
+    <div class="menu__panel">
+      <nav class="menu__nav" aria-label="Menu">
+        <ul class="menu__links">
+          <li><a href="#about" data-menu-link>About</a></li>
+          <li><a href="#episodes" data-menu-link>Episodes</a></li>
+          <li><a href="#fields" data-menu-link>Explore</a></li>
+          <li><a href="#guests" data-menu-link>Guests</a></li>
+          <li><a href="#letters" data-menu-link>Letters</a></li>
+          <li><a href="#contact" data-menu-link>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu__foot">
+        <ul class="socials">
+          <li><a class="social" href="https://www.youtube.com/@facebehindface" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+          <li><a class="social" href="https://www.instagram.com/facebehindfaces/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a class="social" href="https://www.linkedin.com/company/facebehindfaces/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+          <li><a class="social" href="https://facebehindfaces.substack.com" target="_blank" rel="noopener" aria-label="Substack"><svg class="icon" aria-hidden="true"><use href="#i-substack"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="intro-wrap">
+      <!-- Intro: full-bleed photograph and wordmark -->
+      <section class="intro" id="top" aria-label="Face Behind Faces">
+        <div class="intro__media" data-intro-media>
+          <video class="intro__video" src="assets/video/fbf-hero.mp4" poster="assets/img/hero-poster.webp" width="1920" height="1080" muted loop playsinline preload="auto" aria-hidden="true" data-intro-video data-loop-start="0.05" data-loop-end="36.75"></video>
+        </div>
+        <div class="intro__shade" aria-hidden="true"></div>
+        <div class="intro__tiles" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="intro__bottom">
+          <h1 class="intro__word" aria-label="Face Behind Faces">
+            <span class="intro__line" aria-hidden="true"><span data-letters>Face Behind</span></span>
+            <span class="intro__line" aria-hidden="true"><span data-letters>Faces</span><sup>&reg;</sup></span>
+          </h1>
+          <a class="intro__clip" href="https://www.youtube.com/watch?v=GvsXK3M1Y9U" target="_blank" rel="noopener" data-play-trailer aria-label="Play the Face Behind Faces trailer">
+            <img src="assets/img/trailer.webp" alt="" width="1280" height="720">
+            <span class="intro__clip-play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Hero statement -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__text container">
+          <h2 class="hero__title" id="hero-title" data-words>What&rsquo;s it like <br class="br-wide">to do that job?</h2>
+          <p class="hero__lede" data-reveal="far">MJ sits down with guests to ask how they chose a career, what surprised them and what an ordinary day at work looks like.</p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--dark" href="#episodes">Browse episodes</a>
+            <a class="btn btn--primary" href="https://www.youtube.com/watch?v=GvsXK3M1Y9U" target="_blank" rel="noopener" data-play-trailer>Watch trailer</a>
+          </div>
+        </div>
+        <figure class="hero__media" data-iris>
+          <img src="assets/img/fbf-guests-banner.webp" srcset="assets/img/fbf-guests-banner-960.webp 960w, assets/img/fbf-guests-banner-1440.webp 1440w, assets/img/fbf-guests-banner.webp 1901w" sizes="(min-width: 1920px) 1920px, 100vw" alt="MJ at the microphone, flanked by six Face Behind Faces guests." width="1901" height="761" loading="lazy">
+          <div class="available">
+            <span class="available__label">Available On:</span>
+            <ul class="available__list">
+              <li><a href="https://www.youtube.com/@facebehindface" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+              <li><a href="https://www.linkedin.com/company/facebehindfaces/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+              <li><a href="https://www.instagram.com/facebehindfaces/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+              <li><a href="https://facebehindfaces.substack.com" target="_blank" rel="noopener" aria-label="Substack"><svg class="icon" aria-hidden="true"><use href="#i-substack"/></svg></a></li>
+            </ul>
+          </div>
+        </figure>
+      </section>
+    </div>
+
+    <!-- Episodes -->
+    <section class="section section--episodes" id="episodes" aria-labelledby="episodes-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2" id="episodes-title" data-words>The Conversations</h2>
+          <a class="tag tag--link" href="https://www.youtube.com/@facebehindface/videos" target="_blank" rel="noopener" data-reveal><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>All episodes<svg class="icon" aria-hidden="true"><use href="#i-arrow-out"/></svg></a>
+        </div>
+        <ol class="ep-list">
+          <li class="ep-list__item">
+            <a class="ep" href="https://www.youtube.com/watch?v=SY12_uYZFrs" target="_blank" rel="noopener">
+              <span class="ep__num" aria-hidden="true">001</span>
+              <span class="ep__media"><img src="assets/img/ep-kaya.webp" alt="" width="1280" height="720" loading="lazy"></span>
+              <span class="ep__info">
+                <span class="ep__cat">Student life &amp; co-op</span>
+                <h3 class="ep__title">How to Find Your Feet at University</h3>
+                <span class="ep__meta">
+                  <span class="ep__time"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="visually-hidden">Length </span>41:53</span>
+                  <span class="ep__guest"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>Kaya</span>
+                </span>
+              </span>
+              <span class="ep__play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </a>
+          </li>
+          <li class="ep-list__item">
+            <a class="ep" href="https://www.youtube.com/watch?v=3g84Ag-EarY" target="_blank" rel="noopener">
+              <span class="ep__num" aria-hidden="true">002</span>
+              <span class="ep__media"><img src="assets/img/ep-adil.webp" alt="" width="1280" height="720" loading="lazy"></span>
+              <span class="ep__info">
+                <span class="ep__cat">Operations &amp; supply chain</span>
+                <h3 class="ep__title">A Career in Operations and Supply Chain</h3>
+                <span class="ep__meta">
+                  <span class="ep__time"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="visually-hidden">Length </span>35:45</span>
+                  <span class="ep__guest"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>Adil Kalyal</span>
+                </span>
+              </span>
+              <span class="ep__play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </a>
+          </li>
+          <li class="ep-list__item">
+            <a class="ep" href="https://www.youtube.com/watch?v=tu0SaL6TQF0" target="_blank" rel="noopener">
+              <span class="ep__num" aria-hidden="true">003</span>
+              <span class="ep__media"><img src="assets/img/ep-dwight.webp" alt="" width="1280" height="720" loading="lazy"></span>
+              <span class="ep__info">
+                <span class="ep__cat">Marketing &amp; education</span>
+                <h3 class="ep__title">Marketing and the Future of Education</h3>
+                <span class="ep__meta">
+                  <span class="ep__time"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="visually-hidden">Length </span>37:18</span>
+                  <span class="ep__guest"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>Dwight Heinrichs</span>
+                </span>
+              </span>
+              <span class="ep__play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </a>
+          </li>
+          <li class="ep-list__item">
+            <a class="ep" href="https://www.youtube.com/watch?v=zCkaWcD2ohY" target="_blank" rel="noopener">
+              <span class="ep__num" aria-hidden="true">004</span>
+              <span class="ep__media"><img src="assets/img/ep-jacqui.webp" alt="" width="1280" height="720" loading="lazy"></span>
+              <span class="ep__info">
+                <span class="ep__cat">Accounting &amp; finance</span>
+                <h3 class="ep__title">The Skills Tomorrow&rsquo;s Accountants Need</h3>
+                <span class="ep__meta">
+                  <span class="ep__time"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="visually-hidden">Length </span>39:26</span>
+                  <span class="ep__guest"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>Jacqui Gagnon</span>
+                </span>
+              </span>
+              <span class="ep__play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </a>
+          </li>
+          <li class="ep-list__item">
+            <a class="ep" href="https://www.youtube.com/watch?v=oQp8AlWmVWE" target="_blank" rel="noopener">
+              <span class="ep__num" aria-hidden="true">005</span>
+              <span class="ep__media"><img src="assets/img/ep-hina.webp" alt="" width="1280" height="720" loading="lazy"></span>
+              <span class="ep__info">
+                <span class="ep__cat">Human resources</span>
+                <h3 class="ep__title">How HR Shapes Behaviour at Work</h3>
+                <span class="ep__meta">
+                  <span class="ep__time"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="visually-hidden">Length </span>29:50</span>
+                  <span class="ep__guest"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>Hina Jawaid-Kalyal</span>
+                </span>
+              </span>
+              <span class="ep__play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </a>
+          </li>
+        </ol>
+        <p class="ep-more" data-reveal="far">Curious about a particular career? <a class="text-link" href="#fields">Explore by field<svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- About the host + trailer -->
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2" id="about-title" data-words>Why I Started Face Behind Faces</h2>
+          <p class="tag" data-reveal><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Meet the host</p>
+        </div>
+        <div class="about" data-scroll-rise>
+          <div class="about__stats">
+            <div class="stat">
+              <p class="stat__num" data-reveal><span data-count="5" data-pad="2">05</span></p>
+              <p class="stat__text">Conversations so far</p>
+            </div>
+            <div class="stat">
+              <p class="stat__num" data-reveal><span data-count="32" data-pad="2">32</span></p>
+              <p class="stat__text">Short guest reels cut from the interviews</p>
+            </div>
+            <a class="btn btn--dark" href="#letters">More about MJ</a>
+          </div>
+          <div class="about__video video" data-video="trailer" data-yt="GvsXK3M1Y9U">
+            <img class="video__poster" src="assets/img/mj-studio.webp" alt="" width="1280" height="720" loading="lazy">
+            <div class="video__frame" data-yt-slot></div>
+            <div class="video__fade" aria-hidden="true"></div>
+            <a class="play-btn" href="https://www.youtube.com/watch?v=GvsXK3M1Y9U" target="_blank" rel="noopener" data-play-trailer aria-label="Play MJ&rsquo;s story">
+              <span class="play-btn__ring" aria-hidden="true"></span>
+              <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fields -->
+    <section class="section section--fields" id="fields" aria-labelledby="fields-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="tag" data-reveal><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Explore</p>
+          <h2 class="h2" id="fields-title" data-words>Explore Conversations by Field</h2>
+        </div>
+        <a class="feature" href="https://www.youtube.com/@facebehindface/videos" target="_blank" rel="noopener" data-scroll-rise>
+          <span class="feature__text">
+            <span class="pill">Featured season</span>
+            <h3 class="feature__title">Season 2</h3>
+            <span class="feature__desc">How do you know if a career will suit you? MJ asks guests what they enjoy, what&rsquo;s difficult and what they wish they&rsquo;d known.</span>
+          </span>
+          <span class="feature__glow feature__glow--brand" aria-hidden="true"></span>
+          <span class="feature__glow feature__glow--tint" aria-hidden="true"></span>
+          <span class="feature__media" aria-hidden="true">
+            <span class="feature__img feature__img--a"><img src="assets/img/feature-mj.webp" alt="" width="366" height="369" loading="lazy"></span>
+            <span class="feature__img feature__img--b"><img src="assets/img/feature-jacqui.webp" alt="" width="366" height="369" loading="lazy"></span>
+          </span>
+          <span class="feature__shade" aria-hidden="true"></span>
+        </a>
+        <ul class="field-grid">
+          <li data-reveal>
+            <a class="field" href="https://www.youtube.com/watch?v=SY12_uYZFrs" target="_blank" rel="noopener">
+              <span class="field__icon" aria-hidden="true"><svg class="icon"><use href="#i-cap"/></svg></span>
+              <span class="field__body"><h3 class="field__title">Student Life</h3><span class="field__count">1 episode</span></span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="field" href="https://www.youtube.com/watch?v=3g84Ag-EarY" target="_blank" rel="noopener">
+              <span class="field__icon" aria-hidden="true"><svg class="icon"><use href="#i-truck"/></svg></span>
+              <span class="field__body"><h3 class="field__title">Supply Chain</h3><span class="field__count">1 episode</span></span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="field" href="https://www.youtube.com/watch?v=tu0SaL6TQF0" target="_blank" rel="noopener">
+              <span class="field__icon" aria-hidden="true"><svg class="icon"><use href="#i-megaphone"/></svg></span>
+              <span class="field__body"><h3 class="field__title">Marketing</h3><span class="field__count">1 episode</span></span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="field" href="https://www.youtube.com/watch?v=zCkaWcD2ohY" target="_blank" rel="noopener">
+              <span class="field__icon" aria-hidden="true"><svg class="icon"><use href="#i-calculator"/></svg></span>
+              <span class="field__body"><h3 class="field__title">Accounting</h3><span class="field__count">1 episode</span></span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="field" href="https://www.youtube.com/watch?v=oQp8AlWmVWE" target="_blank" rel="noopener">
+              <span class="field__icon" aria-hidden="true"><svg class="icon"><use href="#i-users"/></svg></span>
+              <span class="field__body"><h3 class="field__title">Human Resources</h3><span class="field__count">1 episode</span></span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="field" href="https://facebehindfaces.substack.com" target="_blank" rel="noopener">
+              <span class="field__icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <span class="field__body"><h3 class="field__title">Letters from MJ</h3><span class="field__count">8 letters</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Story: scroll-scrubbed words that open onto the trailer -->
+    <section class="story" id="story" aria-labelledby="story-title">
+      <h2 class="visually-hidden" id="story-title">Business, storytelling, mentorship</h2>
+      <div class="story__track" data-story>
+        <div class="story__stage">
+          <p class="story__word" aria-hidden="true">Business</p>
+          <p class="story__word" aria-hidden="true">Storytelling</p>
+          <p class="story__word" aria-hidden="true">Mentorship</p>
+          <div class="story__card" data-story-card>
+            <div class="story__video video video--bg">
+              <video class="video__poster" src="assets/video/fbf-promo.mp4" poster="assets/img/promo-poster.webp" width="1920" height="1080" muted loop playsinline preload="none" aria-hidden="true" data-ambient-video data-loop-end="59.2"></video>
+              <div class="story__tint" aria-hidden="true"></div>
+            </div>
+            <div class="story__panel">
+              <div class="story__col">
+                <p class="story__num">01</p>
+                <p class="story__text">Each full episode is a long-form conversation with one guest about the field they work in.</p>
+              </div>
+              <div class="story__col story__col--cta">
+                <a class="btn btn--primary" href="https://www.youtube.com/@facebehindface?sub_confirmation=1" target="_blank" rel="noopener">Subscribe Now</a>
+              </div>
+              <div class="story__col">
+                <p class="story__num">02</p>
+                <p class="story__text">Short guest reels pull the key advice out of every episode, for when you&rsquo;re short on time.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guests -->
+    <section class="section section--guests" id="guests" aria-labelledby="guests-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2" id="guests-title" data-words>Hear From Our Guests</h2>
+          <p class="tag" data-reveal><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Guests</p>
+        </div>
+        <div class="slider" data-slider data-scroll-rise="slide" role="region" aria-roledescription="carousel" aria-label="Season 2 guests">
+          <div class="slider__media">
+            <figure class="slider__img is-active" data-slide="0">
+              <img src="assets/img/guest-kaya-portrait.webp" alt="Portrait of Kaya" width="536" height="540" loading="lazy">
+              <figcaption><span class="slider__name">Kaya</span><span class="slider__role">Student life &amp; co-op</span></figcaption>
+            </figure>
+            <figure class="slider__img" data-slide="1">
+              <img src="assets/img/guest-adil-portrait.webp" alt="Portrait of Adil Kalyal" width="536" height="540" loading="lazy">
+              <figcaption><span class="slider__name">Adil Kalyal</span><span class="slider__role">Operations &amp; supply chain</span></figcaption>
+            </figure>
+            <figure class="slider__img" data-slide="2">
+              <img src="assets/img/guest-dwight-portrait.webp" alt="Portrait of Dwight Heinrichs" width="536" height="540" loading="lazy">
+              <figcaption><span class="slider__name">Dwight Heinrichs</span><span class="slider__role">Marketing &amp; education</span></figcaption>
+            </figure>
+            <figure class="slider__img" data-slide="3">
+              <img src="assets/img/guest-jacqui-portrait.webp" alt="Portrait of Jacqui Gagnon" width="536" height="540" loading="lazy">
+              <figcaption><span class="slider__name">Jacqui Gagnon</span><span class="slider__role">Accounting &amp; finance</span></figcaption>
+            </figure>
+            <figure class="slider__img" data-slide="4">
+              <img src="assets/img/guest-hina-portrait.webp" alt="Portrait of Hina Jawaid-Kalyal" width="536" height="540" loading="lazy">
+              <figcaption><span class="slider__name">Hina Jawaid-Kalyal</span><span class="slider__role">Human resources</span></figcaption>
+            </figure>
+          </div>
+          <div class="slider__card">
+            <svg class="slider__mark" aria-hidden="true"><use href="#i-headphones"/></svg>
+            <div class="slider__texts" aria-live="polite">
+              <p class="slider__text is-active" data-slide="0">A four-time Dean&rsquo;s list business student on choosing your courses and professors, finding a co-op internship, and exploring different marketing roles before deciding whether the field is right for you.</p>
+              <p class="slider__text" data-slide="1">Adil explains supply chain in five words: plan, source, make, deliver and return. He also talks about who is a good fit for operations and how he became a teacher.</p>
+              <p class="slider__text" data-slide="2">Dwight discusses authenticity, emotional connection and the stories that help brands earn loyalty, and why marketing is like a chess game.</p>
+              <p class="slider__text" data-slide="3">Jacqui on AI, professional judgment and critical thinking in accounting, and why you should build your career ecosystem, not just your GPA.</p>
+              <p class="slider__text" data-slide="4">Hina explains organizational behaviour at three levels, shares observations on the old boys&rsquo; club in HR, and makes the case for stepping beyond your comfort zone.</p>
+            </div>
+            <div class="slider__progress" aria-hidden="true"><span data-progress></span></div>
+            <p class="slider__count"><span data-current>1</span> / 5</p>
+            <div class="slider__thumbs" role="group" aria-label="Choose a guest">
+              <button class="slider__thumb is-active" type="button" data-goto="0" aria-label="Kaya" aria-pressed="true"><img src="assets/img/thumb-kaya-portrait.webp" alt="" width="160" height="160" loading="lazy"></button>
+              <button class="slider__thumb" type="button" data-goto="1" aria-label="Adil Kalyal" aria-pressed="false"><img src="assets/img/thumb-adil-portrait.webp" alt="" width="160" height="160" loading="lazy"></button>
+              <button class="slider__thumb" type="button" data-goto="2" aria-label="Dwight Heinrichs" aria-pressed="false"><img src="assets/img/thumb-dwight-portrait.webp" alt="" width="160" height="160" loading="lazy"></button>
+              <button class="slider__thumb" type="button" data-goto="3" aria-label="Jacqui Gagnon" aria-pressed="false"><img src="assets/img/thumb-jacqui-portrait.webp" alt="" width="160" height="160" loading="lazy"></button>
+              <button class="slider__thumb" type="button" data-goto="4" aria-label="Hina Jawaid-Kalyal" aria-pressed="false"><img src="assets/img/thumb-hina-portrait.webp" alt="" width="160" height="160" loading="lazy"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Letters -->
+    <section class="section section--letters" id="letters" aria-labelledby="letters-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2" id="letters-title" data-words>Letters From MJ.</h2>
+          <a class="tag tag--link" href="https://facebehindfaces.substack.com/archive" target="_blank" rel="noopener" data-reveal><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>All letters<svg class="icon" aria-hidden="true"><use href="#i-arrow-out"/></svg></a>
+        </div>
+        <ul class="post-grid">
+          <li data-reveal="far">
+            <a class="post" href="https://facebehindfaces.substack.com/p/a-better-way-to-ask-for-help-when" target="_blank" rel="noopener">
+              <span class="post__media"><img src="assets/img/bts-control-desk.webp" alt="" width="1600" height="1200" loading="lazy"></span>
+              <span class="post__body">
+                <span class="post__by">Muhammad Jebrael</span>
+                <h3 class="post__title">How to Ask for Help When You&rsquo;re New</h3>
+                <span class="post__more">Read letter<svg class="icon" aria-hidden="true"><use href="#i-arrow-out"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li data-reveal="far">
+            <a class="post" href="https://facebehindfaces.substack.com/p/before-you-choose-a-career-ask-about" target="_blank" rel="noopener">
+              <span class="post__media"><img src="assets/img/mj-studio.webp" alt="" width="1280" height="720" loading="lazy"></span>
+              <span class="post__body">
+                <span class="post__by">Muhammad Jebrael</span>
+                <h3 class="post__title">Choosing a Career? Ask About an Ordinary Tuesday</h3>
+                <span class="post__more">Read letter<svg class="icon" aria-hidden="true"><use href="#i-arrow-out"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li data-reveal="far">
+            <a class="post" href="https://facebehindfaces.substack.com/p/people-at-work-a-conversation-with" target="_blank" rel="noopener">
+              <span class="post__media"><img src="assets/img/hina-frame.webp" alt="" width="1280" height="720" loading="lazy"></span>
+              <span class="post__body">
+                <span class="post__by">Hina Jawaid-Kalyal</span>
+                <h3 class="post__title">What Does It Mean to Do Well at Work? With Hina</h3>
+                <span class="post__more">Read letter<svg class="icon" aria-hidden="true"><use href="#i-arrow-out"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="post-grid__extra" data-reveal="far">
+            <a class="post" href="https://facebehindfaces.substack.com/p/build-your-career-ecosystem-not-just" target="_blank" rel="noopener">
+              <span class="post__media"><img src="assets/img/ep-jacqui.webp" alt="" width="1280" height="720" loading="lazy"></span>
+              <span class="post__body">
+                <span class="post__by">Jacqui Gagnon</span>
+                <h3 class="post__title">Build your career ecosystem, not just your GPA</h3>
+                <span class="post__more">Watch clip<svg class="icon" aria-hidden="true"><use href="#i-arrow-out"/></svg></span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <a class="brand" href="#top" aria-label="Face Behind Faces, back to top">
+          <span class="badge brand__badge"><img src="assets/img/fbf-logo.webp" alt="" width="52" height="52" loading="lazy"></span>
+        </a>
+        <nav aria-label="Footer">
+          <ul class="footer__links">
+            <li><a class="roll" href="#episodes"><span class="roll__track"><span>Episodes</span><span aria-hidden="true">Episodes</span></span></a></li>
+            <li><a class="roll" href="#guests"><span class="roll__track"><span>Guests</span><span aria-hidden="true">Guests</span></span></a></li>
+            <li><a class="roll" href="#about"><span class="roll__track"><span>About</span><span aria-hidden="true">About</span></span></a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__mid">
+        <div class="footer__intro">
+          <p class="footer__title">A letter from MJ</p>
+          <p class="footer__sub">Get new episodes and the questions I&rsquo;m still thinking about after the microphones are off.</p>
+        </div>
+        <form class="subscribe" action="https://facebehindfaces.substack.com/subscribe" method="get" target="_blank" rel="noopener">
+          <label class="visually-hidden" for="footer-email">Email address</label>
+          <input class="subscribe__input" id="footer-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Email address" required>
+          <button class="btn btn--primary subscribe__btn" type="submit">Subscribe<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </form>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Face Behind Faces. A student-led podcast rooted in Saskatchewan.</p>
+        <p>Contact us at <a class="text-link" href="mailto:fbfpodcasts@gmail.com">fbfpodcasts@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Trailer player -->
+  <dialog class="lightbox" aria-label="Face Behind Faces Season 2 trailer" data-lightbox>
+    <button class="lightbox__close" type="button" aria-label="Close the trailer" data-lightbox-close>
+      <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <div class="lightbox__frame" data-lightbox-slot></div>
+  </dialog>
+</body>
+</html>
